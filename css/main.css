@@ -1828,7 +1828,7 @@ pre .javascript .function {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #38941a;
+  background: #c40a3c;
 }
 .links-of-blogroll {
   font-size: 13px;
@@ -4866,7 +4866,7 @@ body:has(.container.page-home) {
 }
 .tpc-projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 .tpc-project-card {
@@ -4875,10 +4875,19 @@ body:has(.container.page-home) {
   flex-direction: column;
   justify-content: space-between;
   gap: 14px;
+  border: 3px solid #262247 !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  cursor: pointer;
   transition: box-shadow 0.14s ease;
 }
 .tpc-project-card:hover {
   box-shadow: 9px 10px 0 #262247;
+}
+.tpc-project-card:hover .tpc-btn {
+  background: #ffe254;
+  color: #262247 !important;
+  box-shadow: 3px 3px 0 #262247;
 }
 .tpc-project-head {
   display: flex;
